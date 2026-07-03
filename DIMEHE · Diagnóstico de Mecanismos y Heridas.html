@@ -1,0 +1,573 @@
+
+<!-- saved from url=(0151)file:///Users/academiaanamar/Library/Containers/net.whatsapp.WhatsApp/Data/tmp/documents/D8A4D85A-C436-4357-8CDE-70F3C4199761/dimehe%20descargable.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DIMEHE · Diagnóstico de Mecanismos y Heridas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./DIMEHE · Diagnóstico de Mecanismos y Heridas_files/css2" rel="stylesheet">
+<style>
+  :root{
+    --bg:#faf7fd; --bg2:#f1ebf8; --ink:#2c2440; --ink-soft:#5b5270; --line:#e6ddf0;
+    --card:#ffffff; --brand:#6a2c91; --brand-2:#8e44c4; --gold:#caa24a;
+    --miedo:#6c5ce7; --alegria:#e3962b; --tristeza:#2e86ab; --enojo:#d4543c; --afecto:#d2628e;
+    --def:#6a2c91; --san:#1f9e83; --her:#c0476f;
+    --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+    --sans:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    --shadow:0 18px 50px -28px rgba(60,30,90,.45);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    font-family:var(--sans); color:var(--ink); line-height:1.55;
+    background:
+      radial-gradient(1200px 600px at 85% -10%, #efe2f7 0%, transparent 55%),
+      radial-gradient(900px 500px at 0% 100%, #e6f4f1 0%, transparent 50%),
+      var(--bg);
+    min-height:100vh; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:920px; margin:0 auto; padding:28px 20px 80px}
+  .panel{background:var(--card); border:1px solid var(--line); border-radius:22px; box-shadow:var(--shadow)}
+  button{font-family:inherit; cursor:pointer}
+  .btn{border:none; border-radius:999px; padding:14px 30px; font-weight:600; font-size:15px; letter-spacing:.2px;
+       background:linear-gradient(120deg,var(--brand),var(--brand-2)); color:#fff; transition:transform .15s, box-shadow .2s;
+       box-shadow:0 12px 26px -14px rgba(106,44,145,.8)}
+  .btn:hover{transform:translateY(-1px); box-shadow:0 16px 30px -14px rgba(106,44,145,.85)}
+  .btn:focus-visible{outline:3px solid #d9b8ee; outline-offset:2px}
+  .btn.ghost{background:transparent; color:var(--brand); box-shadow:none; border:1.5px solid var(--line)}
+  .btn.ghost:hover{border-color:var(--brand-2); background:#faf5ff}
+  .btn[disabled]{opacity:.4; cursor:not-allowed; transform:none}
+  .eyebrow{font-size:12px; letter-spacing:.28em; text-transform:uppercase; color:var(--brand); font-weight:600}
+  .muted{color:var(--ink-soft)}
+  .hidden{display:none !important}
+
+  /* ---------- Intro ---------- */
+  #intro{text-align:center; padding:56px 34px 48px; position:relative; overflow:hidden}
+  .bfly{width:74px;height:74px;margin:0 auto 14px;display:block}
+  .word{font-family:var(--serif); font-style:italic; font-weight:600; color:var(--brand);
+        font-size:clamp(54px,11vw,96px); line-height:.95; letter-spacing:.5px; margin:6px 0 2px}
+  .sub{font-family:var(--serif); font-style:italic; font-size:clamp(18px,3.4vw,25px); color:var(--brand-2)}
+  #intro p.lead{max-width:560px; margin:22px auto 6px; color:var(--ink-soft); font-size:16px}
+  .emolist{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:24px auto 30px; max-width:560px}
+  .chip{font-size:13px; font-weight:600; padding:7px 15px; border-radius:999px; color:#fff}
+  .note{font-size:12.5px; color:var(--ink-soft); max-width:520px; margin:26px auto 0; border-top:1px solid var(--line); padding-top:18px}
+  .idfields{display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin:6px auto 26px; max-width:480px}
+  .idfields label{display:flex; flex-direction:column; gap:5px; font-size:12px; font-weight:600; color:var(--ink-soft); text-align:left}
+  .idfields input{font-family:inherit; font-size:15px; color:var(--ink); padding:11px 14px; border:1.5px solid var(--line);
+                  border-radius:12px; background:#fff; min-width:180px}
+  .idfields input:focus{outline:none; border-color:var(--brand-2); box-shadow:0 0 0 3px #efe0f9}
+  .ident{font-size:14px; color:var(--ink-soft); margin-top:4px}
+  .ident b{color:var(--ink)}
+  .toast{position:fixed; left:50%; bottom:26px; transform:translateX(-50%) translateY(20px); opacity:0;
+         background:var(--ink); color:#fff; padding:11px 20px; border-radius:999px; font-size:14px; font-weight:500;
+         transition:.25s; pointer-events:none; z-index:50}
+  .toast.show{opacity:1; transform:translateX(-50%) translateY(0)}
+
+  /* ---------- Quiz ---------- */
+  .qhead{padding:24px 28px 4px}
+  .progress{display:flex; gap:6px; margin-bottom:18px}
+  .seg{flex:1; height:6px; border-radius:6px; background:var(--line); transition:background .3s}
+  .qtitle{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap}
+  .qtitle h2{font-family:var(--serif); font-weight:600; font-size:clamp(30px,6vw,42px); margin:2px 0; line-height:1}
+  .qtitle .step{font-size:12.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--ink-soft); font-weight:600}
+  .qinstr{color:var(--ink-soft); font-size:14.5px; margin:8px 0 4px; max-width:640px}
+  .items{padding:8px 18px 6px}
+  .item{display:flex; gap:14px; align-items:flex-start; padding:15px 16px; border:1.5px solid var(--line);
+        border-radius:14px; margin:9px 0; background:#fff; transition:border-color .15s, background .15s, transform .1s; text-align:left; width:100%}
+  .item:hover{border-color:#cdb6e0}
+  .item:active{transform:scale(.995)}
+  .item.on{background:#f7f0fd}
+  .box{flex:0 0 24px; height:24px; margin-top:1px; border-radius:8px; border:2px solid var(--line);
+       display:grid; place-items:center; transition:.15s; color:#fff; font-size:15px}
+  .item.on .box{border-color:transparent}
+  .item .txt{font-size:15px; color:var(--ink)}
+  .qfoot{display:flex; justify-content:space-between; align-items:center; padding:14px 26px 26px; gap:14px}
+  .count{font-size:13px; color:var(--ink-soft)}
+  .count b{color:var(--ink)}
+
+  /* ---------- Results ---------- */
+  .rhead{text-align:center; padding:40px 28px 8px}
+  .rhead h2{font-family:var(--serif); font-weight:600; font-size:clamp(32px,7vw,48px); color:var(--brand); margin:8px 0 2px}
+  .thermo-wrap{display:flex; justify-content:center; gap:clamp(10px,4vw,34px); padding:30px 18px 10px; flex-wrap:wrap}
+  .thermo{display:flex; flex-direction:column; align-items:center; width:62px}
+  .tube{position:relative; width:26px; height:190px; border-radius:16px; background:#eee6f2; overflow:hidden; box-shadow:inset 0 2px 5px rgba(0,0,0,.08)}
+  .fill{position:absolute; left:0; right:0; bottom:0; height:0; border-radius:16px; transition:height 1.1s cubic-bezier(.22,1,.36,1)}
+  .bulb{width:40px; height:40px; border-radius:50%; margin-top:-12px; z-index:2; box-shadow:inset 0 2px 6px rgba(0,0,0,.12)}
+  .tlabel{font-size:12.5px; font-weight:600; margin-top:8px; text-align:center}
+  .tscore{font-family:var(--serif); font-size:24px; font-weight:600; line-height:1; margin-top:2px}
+
+  .legend{display:flex; gap:18px; justify-content:center; flex-wrap:wrap; margin:6px 0 4px; font-size:12.5px; color:var(--ink-soft)}
+  .dot{display:inline-block; width:10px;height:10px;border-radius:50%; margin-right:6px; vertical-align:middle}
+
+  .rank{padding:8px 22px 4px}
+  .rrow{display:flex; align-items:center; gap:14px; padding:14px 16px; border:1px solid var(--line); border-radius:16px; margin:10px 0; background:#fff}
+  .pos{font-family:var(--serif); font-size:30px; font-weight:600; width:42px; text-align:center; color:var(--ink)}
+  .rbar-wrap{flex:1; min-width:0}
+  .rname{display:flex; align-items:center; gap:10px; font-weight:600; font-size:16px}
+  .rbar{height:8px; border-radius:8px; background:var(--line); margin-top:7px; overflow:hidden}
+  .rbar i{display:block; height:100%; border-radius:8px}
+  .role{font-size:11.5px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; padding:5px 11px; border-radius:999px; white-space:nowrap}
+  .role.def{background:#f0e6f8; color:var(--def)}
+  .role.san{background:#e3f6f0; color:var(--san)}
+  .role.her{background:#fceaf0; color:var(--her)}
+  .reorder{display:flex; flex-direction:column; gap:3px}
+  .reorder button{width:26px;height:20px;border:1px solid var(--line); background:#fff; border-radius:6px; color:var(--ink-soft); font-size:11px; line-height:1; padding:0}
+  .reorder button:hover{border-color:var(--brand-2); color:var(--brand)}
+  .tie-note{font-size:13px; color:#9a5a1a; background:#fdf3e3; border:1px solid #f3dfba; padding:10px 14px; border-radius:12px; margin:6px 22px 0}
+
+  .interp{padding:10px 22px 4px}
+  .icard{border:1px solid var(--line); border-radius:18px; margin:14px 0; overflow:hidden; background:#fff}
+  .ihead{display:flex; align-items:center; gap:14px; padding:16px 18px; cursor:pointer; width:100%; background:none; border:none; text-align:left}
+  .ihead .ic-dot{width:14px;height:14px;border-radius:50%; flex:0 0 auto}
+  .ihead h3{font-family:var(--serif); font-size:24px; font-weight:600; margin:0; flex:1}
+  .ihead .ic-role{font-size:11px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; padding:5px 10px; border-radius:999px}
+  .chev{color:var(--ink-soft); transition:transform .25s; font-size:13px}
+  .icard.open .chev{transform:rotate(180deg)}
+  .ibody{padding:0 18px; max-height:0; overflow:hidden; transition:max-height .35s ease, padding .35s ease}
+  .icard.open .ibody{padding:2px 18px 20px; max-height:760px}
+  .matea{display:flex; gap:10px; flex-wrap:wrap; margin:6px 0 14px}
+  .mtag{font-size:12px; padding:6px 12px; border-radius:10px; background:var(--bg2); color:var(--ink)}
+  .mtag b{color:var(--brand)}
+  .block{margin:12px 0}
+  .block .lab{font-size:11.5px; letter-spacing:.12em; text-transform:uppercase; font-weight:700; color:var(--ink-soft); margin-bottom:3px}
+  .block .lab.is-role{color:#fff; display:inline-block; padding:3px 9px; border-radius:7px}
+  .block p{margin:4px 0 0; font-size:15px; color:var(--ink)}
+  .highlight{box-shadow:0 0 0 2px rgba(106,44,145,.12)}
+
+  .rfoot{display:flex; gap:12px; justify-content:center; flex-wrap:wrap; padding:26px}
+  .disclaimer{font-size:12px; color:var(--ink-soft); text-align:center; max-width:620px; margin:0 auto; padding:0 24px}
+
+  @media (max-width:560px){
+    .wrap{padding:16px 12px 60px}
+    #intro{padding:40px 20px 36px}
+    .tube{height:150px}
+    .pos{font-size:24px; width:32px}
+    .role{font-size:10px; padding:4px 8px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important}
+  }
+  @media print{
+    body{background:#fff}
+    #intro,#quiz{display:none !important}
+    .rfoot,.reorder,.tie-note,.chev{display:none !important}
+    .panel{box-shadow:none; border:none}
+    .icard{break-inside:avoid; border-color:#ccc}
+    .icard .ibody{max-height:none !important; padding:2px 18px 20px !important}
+    .ihead{cursor:default}
+    .thermo-wrap,.rrow{break-inside:avoid}
+    .fill{transition:none !important}
+  }
+</style>
+
+</head><body><div class="wrap">
+  <!-- INTRO -->
+  <section id="intro" class="panel">
+    <svg class="bfly" viewBox="0 0 100 100" aria-hidden="true">
+      <g fill="none" stroke="#6a2c91" stroke-width="2.4" stroke-linecap="round">
+        <path d="M50 30 C 30 8, 6 16, 12 40 C 16 58, 40 56, 50 44 Z" fill="#f0e3f8"></path>
+        <path d="M50 30 C 70 8, 94 16, 88 40 C 84 58, 60 56, 50 44 Z" fill="#f0e3f8"></path>
+        <path d="M50 46 C 34 56, 14 64, 20 82 C 26 96, 46 84, 50 64 Z" fill="#e9d8f5"></path>
+        <path d="M50 46 C 66 56, 86 64, 80 82 C 74 96, 54 84, 50 64 Z" fill="#e9d8f5"></path>
+        <line x1="50" y1="26" x2="50" y2="74"></line>
+        <path d="M50 28 C 47 18, 43 14, 40 12"></path>
+        <path d="M50 28 C 53 18, 57 14, 60 12"></path>
+      </g>
+    </svg>
+    <div class="word">DIMEHE</div>
+    <div class="sub">Diagnóstico de Mecanismos y Heridas</div>
+    <p class="lead">Cinco emociones primarias, cincuenta frases. Marca aquello con lo que te identificas y descubre cómo te has protegido, cuál es tu camino de sanación y dónde vive tu herida más profunda.</p>
+    <div class="emolist" id="introChips"><span class="chip" style="background:#6c5ce7">Miedo</span><span class="chip" style="background:#e3962b">Alegría</span><span class="chip" style="background:#2e86ab">Tristeza</span><span class="chip" style="background:#d4543c">Enojo</span><span class="chip" style="background:#d2628e">Afecto</span></div>
+    <div class="idfields">
+      <label>Nombre (opcional)<input id="fName" type="text" placeholder="Tu nombre" autocomplete="name"></label>
+      <label>Fecha<input id="fDate" type="date"></label>
+    </div>
+    <button class="btn" onclick="start()">Comenzar el diagnóstico</button>
+    <p class="note">Es una herramienta de autoconocimiento y reflexión, no un diagnóstico clínico. Responde pensando en lo que ha estado presente <em>a lo largo de tu vida</em>. Si lo que surge te remueve, acompáñalo con un profesional de confianza.</p>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz" class="panel hidden">
+    <div class="qhead">
+      <div class="progress" id="prog"></div>
+      <div class="qtitle">
+        <span class="step" id="qstep"></span>
+        <h2 id="qname"></h2>
+      </div>
+      <p class="qinstr">Marca las frases con las que te sientas identificad@ y que hayan estado presentes a lo largo de tu vida.</p>
+    </div>
+    <div class="items" id="items"></div>
+    <div class="qfoot">
+      <button class="btn ghost" id="backBtn" onclick="prev()">Atrás</button>
+      <span class="count" id="count"></span>
+      <button class="btn" id="nextBtn" onclick="next()">Siguiente</button>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="results" class="panel hidden">
+    <div class="rhead">
+      <svg class="bfly" viewBox="0 0 100 100" aria-hidden="true" style="width:54px;height:54px;margin-bottom:4px">
+        <g fill="#e9d8f5" stroke="#6a2c91" stroke-width="2.4" stroke-linecap="round">
+          <path d="M50 30 C 30 8, 6 16, 12 40 C 16 58, 40 56, 50 44 Z"></path>
+          <path d="M50 30 C 70 8, 94 16, 88 40 C 84 58, 60 56, 50 44 Z"></path>
+          <path d="M50 46 C 34 56, 14 64, 20 82 C 26 96, 46 84, 50 64 Z"></path>
+          <path d="M50 46 C 66 56, 86 64, 80 82 C 74 96, 54 84, 50 64 Z"></path>
+        </g>
+        <line x1="50" y1="26" x2="50" y2="74" stroke="#6a2c91" stroke-width="2.4"></line>
+      </svg>
+      <div class="eyebrow">Tu termómetro emocional</div>
+      <h2>Resultados</h2>
+      <div class="ident" id="ident"></div>
+    </div>
+
+    <div class="thermo-wrap" id="thermo"></div>
+    <div class="legend">
+      <span><span class="dot" style="background:var(--def)"></span>1.º y 2.º · Mecanismo de defensa</span>
+      <span><span class="dot" style="background:var(--san)"></span>3.º · Camino de sanación</span>
+      <span><span class="dot" style="background:var(--her)"></span>4.º y 5.º · Herida más profunda</span>
+    </div>
+
+    <div class="tie-note hidden" id="tieNote"></div>
+    <div class="rank" id="rank"></div>
+    <div class="interp" id="interp"></div>
+
+    <div class="rfoot">
+      <button class="btn" onclick="downloadPDF()">Descargar mi resultado (PDF)</button>
+      <button class="btn ghost" id="copyBtn" onclick="copySummary()">Copiar resumen</button>
+      <button class="btn ghost hidden" id="shareBtn" onclick="shareResults()">Compartir</button>
+      <button class="btn ghost" onclick="restart()">Volver a empezar</button>
+    </div>
+    <p class="disclaimer">DIMEHE · Mapa MATEA (Miedo · Alegría · Tristeza · Enojo · Afecto). Material de autoconocimiento para acompañamiento personal; no sustituye atención psicológica profesional.</p>
+  </section>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const EMO = [
+  {
+    key:"miedo", name:"Miedo", color:"var(--miedo)", hex:"#6c5ce7",
+    herida:"Traición", necesidad:"Protección",
+    traits:"Necesidad de control · catastrófico · desconfiado · inflexible ante los cambios.",
+    items:[
+      "No soporto la incertidumbre.",
+      "De niñ@ me sentí desprotegid@.",
+      "En general me cuesta confiar en las personas.",
+      "Suelo estar en alerta, queriendo controlar las situaciones.",
+      "De niñ@ sentí que debía cargar con mis padres.",
+      "Cuando las situaciones se salen de control, me siento enojad@.",
+      "Me cuesta reconocer mis límites y respetarlos.",
+      "Suelo pensar que algo malo puede suceder.",
+      "Me cuesta expresar mis emociones y sentimientos.",
+      "Me considero alguien que racionaliza sus emociones."
+    ],
+    def:"Control y traición. Vives en alerta, necesitas tenerlo todo bajo control, desconfías y te cuesta soltar; así te protegiste de un mundo que sentiste incierto.",
+    her:"Herida de Traición. De fondo hay desprotección y desamparo vividos en la infancia: el cuidado y la seguridad que necesitabas no estuvieron del todo.",
+    san:"Límites, protección y resguardo. Aprender a brindarte a ti mism@ la seguridad que buscabas afuera y a confiar de a poco."
+  },
+  {
+    key:"alegria", name:"Alegría", color:"var(--alegria)", hex:"#e3962b",
+    herida:"Humillación", necesidad:"Derecho a ser tú mism@",
+    traits:"Extrovertid@ · alma de las fiestas · busca fuentes de alegría · evade los conflictos.",
+    items:[
+      "Soy una persona extrovertida y muy sociable.",
+      "Tiendo a tener una visión positiva y optimista de la vida.",
+      "Busco estar siempre de buenas y actividades que me hacen sentir bien (compras, fiesta, comida, etc.).",
+      "Me suelen decir que soy «el alma de la fiesta».",
+      "Me cuesta decir lo que me duele, hablar de mis miedos y necesidades.",
+      "Me resulta difícil ver y sentir mis partes frágiles o vulnerables.",
+      "Me ha pasado que, por evadir temas conflictivos, se hacen más grandes.",
+      "Me es difícil decir lo que realmente pienso.",
+      "Tiendo a hacer lo que se espera de mí, a ser complaciente.",
+      "Me dicen que siempre estoy sonriente, incluso en situaciones difíciles."
+    ],
+    def:"Posición evasiva: amig@ de todos, siempre de buenas. Esquivas el conflicto y lo que duele buscando estímulos que te suban el ánimo.",
+    her:"Herida de Humillación. La sensación de no tener derecho a ser tú mism@; complaces y sonríes para no quedar expuest@.",
+    san:"Derecho a ser tú mism@: conectar con tu verdadero yo, expresarte con autenticidad y recuperar la capacidad de asombro."
+  },
+  {
+    key:"tristeza", name:"Tristeza", color:"var(--tristeza)", hex:"#2e86ab",
+    herida:"Abandono", necesidad:"Vulnerabilidad",
+    traits:"Vacío · dependencia emocional · victimización · vive en la queja.",
+    items:[
+      "No sé estar sol@ y siento una profunda ansiedad.",
+      "No poner límites ha sido un gran problema en mi vida.",
+      "Siento que necesito apoyo; sol@ me cuesta enfrentar los retos de la vida.",
+      "Me cuesta organizarme: horarios, hábitos, orden y puntualidad.",
+      "En mi infancia me sentía sol@ (porque mis padres trabajaban u otras razones).",
+      "Me cuesta cerrar ciclos en mis relaciones y prefiero sobrellevarlas a sentirme sol@.",
+      "Suelo tener dependencia económica.",
+      "Siento que a mí me pasan más cosas difíciles que a los demás.",
+      "Siento que la vida o las personas me deben, porque nunca tuve todo lo que necesitaba.",
+      "Me considero una persona muy apegada a mis seres queridos."
+    ],
+    def:"Codependencia y apego. Te cuesta poner límites y soltar; haces de las personas tus piernas para no quedarte sol@.",
+    her:"Herida de Abandono. Una infancia vivida con muchas pérdidas y vulnerabilidad, con la soledad como telón de fondo.",
+    san:"Contactar tu vulnerabilidad, soltar y cerrar los duelos; conectar con tus emociones y fortalecer tu propia energía."
+  },
+  {
+    key:"enojo", name:"Enojo", color:"var(--enojo)", hex:"#d4543c",
+    herida:"Injusticia", necesidad:"Límites",
+    traits:"Perfeccionista · autoexigid@ · autocrítico · no puede con la injusticia · vive en el «deber ser».",
+    items:[
+      "Me cuesta mostrar mi vulnerabilidad; prefiero mostrarme fuerte.",
+      "Soy una persona exigente conmigo misma.",
+      "Soy una persona autocrítica.",
+      "Tiendo a tener poca paciencia y a ser intolerante.",
+      "Mi primera reacción suele ser el ataque cuando alguien me cuestiona.",
+      "Me molestan mucho las injusticias.",
+      "Me gusta seguir las normas y las reglas.",
+      "Tiendo a ser una persona competitiva.",
+      "Me cuesta pedir apoyo.",
+      "No me siento cómod@ recibiendo ayuda de los demás."
+    ],
+    def:"Perfección, autocrítica y orden. Te vuelves hiperracional y exigente; la fortaleza y el control te protegen de mostrarte vulnerable.",
+    her:"Herida de Injusticia. De fondo, un entorno violento o padres iracundos; aprendiste a defenderte endureciéndote.",
+    san:"Poner límites y permitirte sentir esta emoción; generar hábitos, aprender a sostener, darte estructura y orden amables."
+  },
+  {
+    key:"afecto", name:"Afecto", color:"var(--afecto)", hex:"#d2628e",
+    herida:"Rechazo", necesidad:"Vínculo",
+    traits:"No sabe poner límites · ingenu@ · necesidad de ser querid@ · busca aceptación.",
+    items:[
+      "Tiendo a confiar fácilmente en la gente.",
+      "Prefiero dejar pasar las cosas para no tener conflictos.",
+      "Para mí es muy importante contar con el afecto de las personas con las que me relaciono.",
+      "Me cuesta poner límites, aunque me incomode lo que otros hacen.",
+      "Me gusta crear grupos y disfruto la convivencia.",
+      "Me agrada ser punto de enlace, mediar y generar pertenencia.",
+      "Soy buen anfitrión: cálid@, empátic@, me gusta hacer sentir bien a las personas.",
+      "Aprecio mucho la armonía y la calidez en el trato con los demás.",
+      "La gente confía fácilmente en mí.",
+      "Estoy dispuest@ a sacrificar cosas para ser querid@."
+    ],
+    def:"Te gusta caer bien a todos y te cuesta poner límites. La calidez y la entrega aseguran el afecto que necesitas.",
+    her:"Herida de Rechazo. Falta de vinculación, soledad y la sensación de no tener una conexión afectiva real.",
+    san:"Darte permiso de vincularte, de acercarte y de amar; recibir afecto sin tener que ganártelo."
+  }
+];
+
+let answers = {}; EMO.forEach(e=>answers[e.key]=new Set());
+let step = 0;
+let order = null; // user-adjustable ranking
+let identity = {name:"", date:""};
+
+// default today's date
+(function(){
+  const d = new Date(); const p = n => String(n).padStart(2,"0");
+  const el = document.getElementById("fDate");
+  if(el) el.value = `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`;
+})();
+
+// intro chips
+document.getElementById("introChips").innerHTML =
+  EMO.map(e=>`<span class="chip" style="background:${e.hex}">${e.name}</span>`).join("");
+
+function start(){
+  identity.name = (document.getElementById("fName").value||"").trim();
+  identity.date = document.getElementById("fDate").value||"";
+  step=0; show("quiz"); renderStep(); window.scrollTo({top:0,behavior:"smooth"});
+}
+function show(id){ ["intro","quiz","results"].forEach(s=>document.getElementById(s).classList.toggle("hidden", s!==id)); }
+
+function renderStep(){
+  const e = EMO[step];
+  document.documentElement.style.setProperty("--accent", e.hex);
+  document.getElementById("qstep").textContent = `Cuestionario ${step+1} de 5`;
+  const name = document.getElementById("qname"); name.textContent = e.name; name.style.color = e.hex;
+  // progress segments
+  document.getElementById("prog").innerHTML = EMO.map((x,i)=>
+    `<div class="seg" style="background:${i<=step?x.hex:'var(--line)'}"></div>`).join("");
+  // items
+  document.getElementById("items").innerHTML = e.items.map((t,i)=>{
+    const on = answers[e.key].has(i);
+    return `<button class="item ${on?'on':''}" onclick="toggle(${i})" aria-pressed="${on}">
+      <span class="box" style="${on?`background:${e.hex};border-color:${e.hex}`:''}">${on?'✓':''}</span>
+      <span class="txt">${t}</span></button>`;
+  }).join("");
+  updateCount();
+  document.getElementById("backBtn").disabled = step===0;
+  document.getElementById("nextBtn").textContent = step===4 ? "Ver resultados" : "Siguiente";
+}
+function toggle(i){
+  const k = EMO[step].key;
+  answers[k].has(i) ? answers[k].delete(i) : answers[k].add(i);
+  renderStep();
+}
+function updateCount(){
+  const n = answers[EMO[step].key].size;
+  document.getElementById("count").innerHTML = `<b>${n}</b> de 10 seleccionadas`;
+}
+function next(){ if(step<4){step++; renderStep(); window.scrollTo({top:0,behavior:"smooth"});} else { renderResults(); } }
+function prev(){ if(step>0){step--; renderStep(); window.scrollTo({top:0,behavior:"smooth"});} }
+
+function baseRanking(){
+  return EMO.map((e,i)=>({key:e.key, idx:i, score:answers[e.key].size}))
+            .sort((a,b)=> b.score - a.score || a.idx - b.idx);
+}
+function roleFor(pos){ return pos<2 ? "def" : pos===2 ? "san" : "her"; }
+const ROLE_LABEL = {def:"Mecanismo de defensa", san:"Camino de sanación", her:"Herida más profunda"};
+const ROLE_VAR = {def:"var(--def)", san:"var(--san)", her:"var(--her)"};
+
+function renderResults(){
+  order = baseRanking();
+  show("results");
+  const dt = fmtDate(identity.date);
+  document.getElementById("ident").innerHTML =
+    (identity.name ? `<b>${escapeHtml(identity.name)}</b>` : "") +
+    (identity.name && dt ? " · " : "") + (dt || "");
+  if(navigator.share) document.getElementById("shareBtn").classList.remove("hidden");
+  drawThermo();
+  drawRank();
+  drawInterp();
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function fmtDate(iso){
+  if(!iso) return "";
+  const [y,m,d] = iso.split("-"); if(!d) return iso;
+  return `${d}/${m}/${y}`;
+}
+function escapeHtml(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+
+function drawThermo(){
+  document.getElementById("thermo").innerHTML = EMO.map(e=>{
+    const s = answers[e.key].size, pct = s/10*100;
+    return `<div class="thermo">
+      <div class="tube"><div class="fill" data-h="${pct}" style="background:${e.hex}"></div></div>
+      <div class="bulb" style="background:${e.hex}"></div>
+      <div class="tlabel" style="color:${e.hex}">${e.name}</div>
+      <div class="tscore" style="color:${e.hex}">${s}</div>
+    </div>`;
+  }).join("");
+  requestAnimationFrame(()=>{ setTimeout(()=>{
+    document.querySelectorAll("#thermo .fill").forEach(f=> f.style.height = f.dataset.h + "%");
+  },120); });
+}
+
+function drawRank(){
+  // tie detection around the boundaries (pos 2/3 -> def/san, pos 3/4 -> san/her)
+  const ties = [];
+  for(let i=0;i<order.length-1;i++){
+    if(order[i].score===order[i+1].score && roleFor(i)!==roleFor(i+1))
+      ties.push(`${EMO[order[i].idx].name} y ${EMO[order[i+1].idx].name}`);
+  }
+  const tn = document.getElementById("tieNote");
+  if(ties.length){
+    tn.classList.remove("hidden");
+    tn.innerHTML = `⚖️ Hay un empate (${ties.join(", ")}). El orden cambia el significado: usa las flechas para colocar arriba aquella con la que <b>más te identificas</b>.`;
+  } else tn.classList.add("hidden");
+
+  const max = Math.max(1, ...order.map(o=>o.score));
+  document.getElementById("rank").innerHTML = order.map((o,pos)=>{
+    const e = EMO[o.idx], r = roleFor(pos);
+    return `<div class="rrow">
+      <div class="pos">${pos+1}.º</div>
+      <div class="rbar-wrap">
+        <div class="rname"><span class="dot" style="background:${e.hex}"></span>${e.name}
+          <span class="muted" style="font-weight:400">· ${o.score}/10</span></div>
+        <div class="rbar"><i style="width:${o.score/max*100}%;background:${e.hex}"></i></div>
+      </div>
+      <span class="role ${r}">${ROLE_LABEL[r]}</span>
+      <div class="reorder">
+        <button onclick="move(${pos},-1)" ${pos===0?'disabled style=opacity:.3':''} aria-label="Subir">▲</button>
+        <button onclick="move(${pos},1)" ${pos===4?'disabled style=opacity:.3':''} aria-label="Bajar">▼</button>
+      </div>
+    </div>`;
+  }).join("");
+}
+
+function move(pos,dir){
+  const j = pos+dir; if(j<0||j>4) return;
+  [order[pos],order[j]] = [order[j],order[pos]];
+  drawRank(); drawInterp();
+}
+
+function drawInterp(){
+  document.getElementById("interp").innerHTML = order.map((o,pos)=>{
+    const e = EMO[o.idx], r = roleFor(pos);
+    const txt = r==="def"? e.def : r==="san"? e.san : e.her;
+    const open = pos<2 ? "open" : "";
+    return `<div class="icard ${open}">
+      <button class="ihead" onclick="this.parentElement.classList.toggle('open')">
+        <span class="ic-dot" style="background:${e.hex}"></span>
+        <h3>${pos+1}.º · ${e.name}</h3>
+        <span class="ic-role" style="background:${ROLE_VAR[r]};color:#fff">${ROLE_LABEL[r]}</span>
+        <span class="chev">▼</span>
+      </button>
+      <div class="ibody">
+        <div class="matea">
+          <span class="mtag"><b>Emoción:</b> ${e.name}</span>
+          <span class="mtag"><b>Herida:</b> ${e.herida}</span>
+          <span class="mtag"><b>Necesidad:</b> ${e.necesidad}</span>
+        </div>
+        <div class="block">
+          <span class="lab is-role" style="background:${ROLE_VAR[r]}">${ROLE_LABEL[r]}</span>
+          <p>${txt}</p>
+        </div>
+        <div class="block">
+          <span class="lab">Rasgos asociados</span>
+          <p class="muted">${e.traits}</p>
+        </div>
+      </div>
+    </div>`;
+  }).join("");
+}
+
+function restart(){
+  answers = {}; EMO.forEach(e=>answers[e.key]=new Set());
+  step=0; order=null; show("intro"); window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function buildSummary(){
+  const dt = fmtDate(identity.date);
+  let s = "DIMEHE · Diagnóstico de Mecanismos y Heridas\n";
+  if(identity.name) s += "Nombre: " + identity.name + "\n";
+  if(dt) s += "Fecha: " + dt + "\n";
+  s += "\nResultados (de mayor a menor):\n";
+  order.forEach((o,pos)=>{
+    const e = EMO[o.idx], r = roleFor(pos);
+    s += `${pos+1}.º  ${e.name} — ${o.score}/10 · ${ROLE_LABEL[r]}\n`;
+  });
+  s += "\nInterpretación:\n";
+  order.forEach((o,pos)=>{
+    const e = EMO[o.idx], r = roleFor(pos);
+    const txt = r==="def"? e.def : r==="san"? e.san : e.her;
+    s += `\n• ${e.name} (${pos+1}.º · ${ROLE_LABEL[r]})\n  Herida: ${e.herida} · Necesidad: ${e.necesidad}\n  ${txt}\n`;
+  });
+  s += "\n— Herramienta de autoconocimiento, no es un diagnóstico clínico.";
+  return s;
+}
+
+function toast(msg){
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(window.__tt); window.__tt = setTimeout(()=>t.classList.remove("show"), 2200);
+}
+
+function downloadPDF(){ window.print(); }
+
+async function copySummary(){
+  const text = buildSummary();
+  try{
+    await navigator.clipboard.writeText(text);
+    toast("Resumen copiado ✓");
+  }catch(e){
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand("copy"); toast("Resumen copiado ✓"); }
+    catch(_){ toast("No se pudo copiar"); }
+    document.body.removeChild(ta);
+  }
+}
+
+async function shareResults(){
+  const text = buildSummary();
+  try{
+    await navigator.share({title:"Mi resultado DIMEHE", text});
+  }catch(e){ /* usuario canceló: sin acción */ }
+}
+</script>
+</body></html>
